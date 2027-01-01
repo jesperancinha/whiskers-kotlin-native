@@ -42,7 +42,7 @@ kotlin {
         }
 
     }
-    val ktorVersion = "3.3.3"
+    val ktorVersion = "3.6.3"
     sourceSets {
         val nativeMain by getting {
             dependencies {
@@ -50,8 +50,8 @@ kotlin {
                 implementation("io.ktor:ktor-server-cio:$ktorVersion")
                 implementation("io.ktor:ktor-server-content-negotiation:$ktorVersion")
                 implementation("io.ktor:ktor-serialization-kotlinx-json:$ktorVersion")
-                implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
-                implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.7.1-0.6.x-compat")
+                implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
+                implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.9.1-0.6.x-compat")
                 implementation("app.cash.sqldelight:runtime:2.2.1")
             }
         }
