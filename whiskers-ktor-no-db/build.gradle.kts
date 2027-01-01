@@ -38,7 +38,7 @@ kotlin {
             }
         }
     }
-    val ktorVersion = "3.3.3"
+    val ktorVersion = "3.6.3"
     sourceSets {
         val nativeMain by getting {
             dependencies {
